@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Styland Salon - Premium Beauty Care</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/service-hair.png') no-repeat center center/cover;
+            padding: 150px 0 100px;
+            color: var(--text-white);
+            text-align: center;
+        }
+        .services-menu {
+            padding: var(--section-padding);
+        }
+        .service-category {
+            margin-bottom: 80px;
+        }
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .service-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px dashed #ddd;
+            background: var(--white);
+            transition: var(--transition);
+        }
+        .service-item:hover {
+            background: var(--bg-light);
+            border-bottom-color: var(--primary-gold);
+        }
+        .service-info h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        .service-info p {
+            font-size: 14px;
+            color: #777;
+        }
+        .service-price {
+            color: var(--primary-gold);
+            font-weight: 700;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><h1>Styland</h1></a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html" class="active">Services</a>
+                <a href="blogs.html">Blogs</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="hero-content" style="padding-top: 100px;">
+                <h1>Our Services</h1>
+                <p>Tailored beauty experiences for the modern Indian soul.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Menu -->
+    <section class="services-menu">
+        <div class="container">
+            <div class="service-intro reveal" style="text-align: center; margin-bottom: 60px;">
+                <span style="color: var(--primary-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 2px;">Trust the Experience</span>
+                <p style="max-width: 800px; margin: 20px auto; font-size: 18px; line-height: 1.8;">At Styland Salon, we redefine luxury beauty care with expert styling, advanced treatments, and personalized attention. Explore our wide range of professional services designed to make you look and feel your best.</p>
+            </div>
+
+            <div class="service-grid-premium">
+                <!-- Hair Styling & Coloring -->
+                <a href="service-pages/hair-styling-coloring.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=800" alt="Hair Styling">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Hair Styling & Coloring</h3>
+                        <p>Discover your perfect look with precision haircuts, trendy styling, and vibrant coloring. From balayage to smoothening, our experts craft styles that complement your personality.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Facials & Skin Care -->
+                <a href="service-pages/facials-skin-care.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?q=80&w=800" alt="Facials & Skin Care">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Facials & Skin Care</h3>
+                        <p>Rejuvenate and glow with our custom facials, charcoal masks, and skin-brightening therapies. Our advanced treatments restore radiance while nourishing your skin from within.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Hair Treatments & Repair -->
+                <a href="service-pages/hair-treatments.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800" alt="Hair Treatments">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Hair Treatments & Repair</h3>
+                        <p>Revive your hair with professional keratin, cysteine, and deep-conditioning therapies. Our treatments repair damage, restore shine, and enhance long-lasting strength.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Makeup & Grooming -->
+                <a href="service-pages/makeup-grooming.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=800" alt="Makeup & Grooming">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Makeup & Grooming</h3>
+                        <p>Turn every occasion into a special one. From bridal and party makeup to men’s grooming and beard styling — we help you put your best face forward.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Nail Art & Extensions -->
+                <a href="service-pages/nail-art.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=800" alt="Nail Art">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Nail Art & Extensions</h3>
+                        <p>Get creative with your nails! Choose from elegant extensions, intricate nail art, and long-lasting manicures that express your style perfectly.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <!-- Waxing, Hygiene & Beauty Care -->
+                <a href="service-pages/waxing-hygiene.html" class="service-card reveal" style="text-decoration: none; color: inherit;">
+                    <div class="service-card-image">
+                        <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=800" alt="Waxing & Hygiene">
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Waxing, Hygiene & Beauty Care</h3>
+                        <p>Smooth, soft, and flawless — our hygienic waxing services ensure total comfort and precision for both ladies and gents.</p>
+                        <span class="read-more" style="color: var(--primary-gold); font-weight: 600;">Explore Service <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="footer-main-grid">
+                <!-- Col 1: About -->
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <p>At Styland Salon, we blend creativity with care to give you the perfect look every time. From
+                        expert hair styling and skincare to relaxing spa experiences, our team ensures you leave
+                        feeling confident, radiant, and refreshed.</p>
+                    <div class="footer-social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Gallery</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Our Service -->
+                <div class="footer-col">
+                    <h4>Our Service</h4>
+                    <ul>
+                        <li><a href="service-pages/hair-styling-coloring.html">Hair Styling & Coloring</a></li>
+                        <li><a href="service-pages/facials-skin-care.html">Facials & Skin Care</a></li>
+                        <li><a href="service-pages/waxing-hygiene.html">Waxing & Hygiene</a></li>
+                        <li><a href="service-pages/makeup-grooming.html">Makeup & Grooming</a></li>
+                        <li><a href="service-pages/nail-art.html">Nail Art & Extensions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Free Estimate -->
+                <div class="footer-col">
+                    <h4>Free Estimate</h4>
+                    <p><strong>Call Us: +91 9278024233</strong></p>
+                    <p style="margin-top: 15px;">Your beauty journey begins here — book your session today!</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-legal">
+            <div class="container">
+                <div class="legal-flex">
+                    <p>Copyright © 2026 Styland Salon</p>
+                    <p class="designer-tag">Powered By <span>Digital Next Technologies</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919278024233" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
