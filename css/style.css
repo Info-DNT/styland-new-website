@@ -16,8 +16,8 @@
     --white: #FFFFFF;
 
     /* Typography */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Marcellus', serif;
+    --font-body: 'Outfit', sans-serif;
 
     /* Spacing */
     --section-padding: 60px 0;
@@ -186,10 +186,19 @@ header.scrolled {
 }
 
 .logo h1 {
-    color: var(--primary-gold);
-    font-size: 28px;
-    text-transform: uppercase;
-    letter-spacing: 2px;
+    display: none; /* Hide text logo if using image */
+}
+
+.logo-img {
+    height: 40px; /* Reduced from 60px */
+    width: auto;
+    display: block;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+    transition: var(--transition);
+}
+
+header.scrolled .logo-img {
+    height: 30px; /* Reduced from 45px */
 }
 
 .nav-links {
